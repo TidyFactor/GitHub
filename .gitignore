@@ -1,1 +1,7 @@
 /dist
+
+# Release & Python artifacts
+dist/
+*.skill
+*.zip
+__pycache__/
